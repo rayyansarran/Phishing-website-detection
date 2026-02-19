@@ -68,11 +68,10 @@ phishing-platform/
 ├── dataset/
 │ └── phishing_dataset.csv
 │
-├── model/
+├── ml_model/
+│ └── train_model.py
 │ └── phishing_model.pkl
-│
-├── feature_extraction.py
-├── train_model.py
+│ └── feature_extraction.py
 ├── app.py
 │
 ├── templates/
@@ -92,8 +91,8 @@ phishing-platform/
 
 ### 1️⃣ Clone Repository
 
-git clone https://github.com/yourusername/phishing-platform.git
-cd phishing-platform
+git clone https://github.com/rayyansarran/phishing-website-detection.git
+cd phishing-website-detection
 
 
 ### 2️⃣ Create Virtual Environment
@@ -238,4 +237,5 @@ Cybersecurity & Machine Learning Enthusiast
 ## 📜 License
 
 This project is for educational and research purposes only.  
+
 Use responsibly and ethically.
