@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1 class="font-orbitron text-success mb-4">Scan URL for Phishing</h1>
+        <p class="lead mb-5">Analyze URLs using AI and behavioral analysis to detect threats.</p>
+
+        <div class="card bg-secondary bg-opacity-10 border-success shadow-lg p-4">
+            <div class="input-group input-group-lg">
+                <input type="text" id="urlInput" class="form-control bg-dark text-white border-secondary"
+                    placeholder="Enter URL (e.g., http://example.com)" required>
+                <button class="btn btn-success font-weight-bold" type="submit" onclick="scanUrl()">
+                    SCAN NOW
+                </button>
+            </div>
+        </div>
+
+        <div id="loading" class="mt-4 d-none">
+            <div class="spinner-border text-success" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="mt-2 text-success">Analyzing URL features...</p>
+        </div>
+
+        <div id="result" class="mt-5 d-none fade-in">
+            <!-- Result content will be injected here -->
+        </div>
+    </div>
+</div>
+{% endblock %}
